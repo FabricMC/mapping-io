@@ -4,6 +4,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ## [Unreleased]
+- Fixed mapping element names and descriptors falling back to source values for an unknown namespace ID
 
 ## [0.9.2] - 2026-10-29
 - Fixed `EmptyElementFilter` stripping Javadocs from mapped elements

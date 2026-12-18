@@ -225,6 +225,8 @@ public interface MappingTreeView {
 
 		@Nullable
 		default String getName(int namespace) {
+			if (namespace == NULL_NAMESPACE_ID) return null;
+
 			if (namespace < 0) {
 				return getSrcName();
 			} else {
@@ -316,6 +318,8 @@ public interface MappingTreeView {
 
 		@Nullable
 		default String getDesc(int namespace) {
+			if (namespace == NULL_NAMESPACE_ID) return null;
+
 			String srcDesc = getSrcDesc();
 
 			if (namespace < 0 || srcDesc == null) {
